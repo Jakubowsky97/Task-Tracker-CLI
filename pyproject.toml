@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task-tracker-CLI"
+version = "0.1.0"
+description = "Simple CLI Task Tracker"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["task_tracker", "task_actions", "Task"]
+
+[project.scripts]
+tt = "task_tracker:main"
